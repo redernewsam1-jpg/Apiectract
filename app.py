@@ -7,7 +7,7 @@ app = Flask(__name__)
 
 # Security setting: False karne par sirf ALLOWED_USERS hi API chala payenge
 ALLOW_ALL_USERS = True
-ALLOWED_USERS = ["5647194983", "7793257011"]
+ALLOWED_USERS = ["1403488629"]
 
 
 def parse_params(req):
